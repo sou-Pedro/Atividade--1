@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=#, initial-scale=1.0">
+    <title>Calcular a Media</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>AC1<input type="number" [(ngModel)]="AC1" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>AC2<input type="number" [(ngModel)]="AC2" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>AF<input type="number" [(ngModel)]="AF" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="buttons">
+                <button (click)="calcularMedia()">Calcular</button> &nbsp;
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="result">
+                <h3>Resultado: {{resultado}}</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

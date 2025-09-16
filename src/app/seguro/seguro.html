@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguro Automotivo</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Nome do Segurado:</h3>
+                <input type="text" [(ngModel)]="nome" placeholder="Digite aqui">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Sexo:</h3>
+                <select [(ngModel)]="sexo">
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Idade:</h3>
+                <input type="number" [(ngModel)]="idade" placeholder="Digite aqui">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Valor do Automóvel (R$):</h3>
+                <input type="number" [(ngModel)]="valorAutomovel" placeholder="Digite aqui">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="buttons">
+                <button (click)="calcularApolice()">Calcular Apólice</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row" *ngIf="valorApolice !== null">
+        <div class="col-md-4">
+            <div class="result">
+                <h3>Valor da Apólice: R$ {{ valorApolice | number:'1.2-2' }}</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

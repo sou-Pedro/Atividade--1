@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Peso (kg):</h3>
+                <input type="number" [(ngModel)]="peso" placeholder="Digite seu peso">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Altura (m):</h3>
+                <input type="number" [(ngModel)]="altura" placeholder="Digite sua altura" step="0.01">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="buttons">
+                <button (click)="calcularIMC()">Calcular</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row" *ngIf="imc !== null">
+        <div class="col-md-4">
+            <div class="result">
+                <h3>IMC: {{ imc | number:'1.2-2' }}</h3>
+                <h3>Classificação: {{ classificacao }}</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

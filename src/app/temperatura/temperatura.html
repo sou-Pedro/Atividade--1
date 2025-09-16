@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=#, initial-scale=1.0">
+    <title>Conversor de temperatura</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Celcius<input type="number" [(ngModel)]="celsius" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Fahrenheit<input type="number" [(ngModel)]="fahrenheit" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="input">
+                <h3>Kelvin<input type="number" [(ngModel)]="kelvin" placeholder="Digite aqui"></h3>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="buttons">
+                <button (click)="converter()">Converter</button> &nbsp;
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="result">
+                <h3>Resultado: Fahrenheit - {{fahrenheit}} e Kelvin- {{kelvin}}</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
